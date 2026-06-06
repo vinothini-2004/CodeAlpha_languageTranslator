@@ -1,17 +1,5 @@
-# 🌐 LinguaFlow v2 — Fixed & Fast Language Translator
-
-## ✅ What Was Fixed
-
-| Bug | Fix Applied |
-|-----|-------------|
-| "apply" → "யாகூ!" (Yahoo!) | Switched from MyMemory to **Google Translate API** |
-| "how are you", "love you" missing translation | Google API returns accurate results |
-| Very slow response | Google API is **3-5x faster** than MyMemory |
-| Empty translations | Added error handling + automatic fallback |
-
----
-
-## 🚀 How to Run (Step by Step)
+LinguaFlow v2 — Fixed & Fast Language Translator
+How to Run (Step by Step)
 
 ### ✅ Method 1 — Just Open (Easiest, No Installation)
 1. Download and unzip `language-translator.zip`
@@ -21,16 +9,12 @@
 
 > Works in: **Chrome, Firefox, Edge, Brave, Opera**
 
----
-
 ### ✅ Method 2 — VS Code + Live Server (Best for Development)
 1. Install [VS Code](https://code.visualstudio.com/)
 2. Open VS Code → Extensions → Search **"Live Server"** → Install
 3. Open the project folder in VS Code (`File → Open Folder`)
 4. Right-click `index.html` → **"Open with Live Server"**
 5. Browser opens at `http://127.0.0.1:5500`
-
----
 
 ### ✅ Method 3 — Python (If Python is installed)
 ```bash
